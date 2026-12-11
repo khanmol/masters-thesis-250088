@@ -238,7 +238,7 @@ The real-world notebook rebuilds a 3D face from a single webcam photo with **3DD
   title  = {L-3FAs: A Lightweight Three-Dimensional Face Authentication System
             Using Knowledge Distillation and Geometric Pruning},
   author = {Khatri, Anmol},
-  school = {Your University},
+  school = {Softwarica College, Aff. Coventry University},
   type   = {MSc thesis, Data Science and Computational Intelligence},
   year   = {2026},
   note   = {Student ID 250088},
